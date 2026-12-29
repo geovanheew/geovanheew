@@ -1,16 +1,83 @@
-<h1 align="center">Hi 👋, I'm Geovanne</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=geovanheew&label=Profile%20views&color=0e75b6&style=flat" alt="geovanheew" /> </p>
+<!-- Banner Steampunk Animado (Create Aeronautics) -->
+<img src="./assets/steampunk-banner.svg" alt="Geovanne Steampunk Banner" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=geovanheew" alt="geovanheew" /></a> </p>
+<br/><br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.youtube.com/c/geovanheew" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="geovanheew" height="30" width="40" /></a>
-</p>
+<!-- Badges de Status & Social (Paleta Latão, Cobre e Carvão) -->
+<a href="https://www.youtube.com/c/geovanheew" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-@geovanheew-C1121F?style=for-the-badge&logo=youtube&logoColor=F5EBE0" alt="YouTube" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=geovanheew&label=WORKSHOP+VIEWS&color=D4942A&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/LOCATION-BRAZIL-1F1918?style=for-the-badge&labelColor=8C5814" alt="Brazil" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-plain.svg" alt="rust" width="40" height="40"/> </a> <a href="https://www.sketch.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sketchapp/sketchapp-icon.svg" alt="sketch" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=geovanheew&" alt="geovanheew" /></p>
+<br/>
+
+<img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />
+
+### ⚙️ Sobre a Oficina (`Workshop Log`)
+
+```text
+> Piloto & Engenheiro Criativo — Brasil 🇧🇷
+> Construindo aplicações Full-Stack, motores 3D em Three.js, jogos e automações com IA.
+> Fã de engrenagens, estética Steampunk e engenharia mecânica (Create Aeronautics vibes).
+```
+
+<img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />
+
+### 🛠️ Engrenagens & Ferramentas (`Tech Stack`)
+
+<div align="center">
+
+#### 🎨 Frontend, Mobile & UI
+![TypeScript](https://img.shields.io/badge/TypeScript-1F1918?style=for-the-badge&logo=typescript&logoColor=F6C453)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F1918?style=for-the-badge&logo=javascript&logoColor=F6C453)
+![React](https://img.shields.io/badge/React-1F1918?style=for-the-badge&logo=react&logoColor=89C2D9)
+![React Native](https://img.shields.io/badge/React_Native-1F1918?style=for-the-badge&logo=react&logoColor=89C2D9)
+![Angular](https://img.shields.io/badge/Angular-1F1918?style=for-the-badge&logo=angular&logoColor=C1121F)
+![Vue.js](https://img.shields.io/badge/Vue.js-1F1918?style=for-the-badge&logo=vuedotjs&logoColor=F6C453)
+![Flutter](https://img.shields.io/badge/Flutter-1F1918?style=for-the-badge&logo=flutter&logoColor=89C2D9)
+![Electron](https://img.shields.io/badge/Electron-1F1918?style=for-the-badge&logo=electron&logoColor=89C2D9)
+![HTML5](https://img.shields.io/badge/HTML5-1F1918?style=for-the-badge&logo=html5&logoColor=E07A5F)
+![CSS3](https://img.shields.io/badge/CSS3-1F1918?style=for-the-badge&logo=css3&logoColor=89C2D9)
+
+#### ⚙️ Backend, Sistemas & Bancos de Dados
+![Node.js](https://img.shields.io/badge/Node.js-1F1918?style=for-the-badge&logo=nodedotjs&logoColor=F6C453)
+![NestJS](https://img.shields.io/badge/NestJS-1F1918?style=for-the-badge&logo=nestjs&logoColor=C1121F)
+![Express](https://img.shields.io/badge/Express-1F1918?style=for-the-badge&logo=express&logoColor=F5EBE0)
+![Python](https://img.shields.io/badge/Python-1F1918?style=for-the-badge&logo=python&logoColor=F6C453)
+![Rust](https://img.shields.io/badge/Rust-1F1918?style=for-the-badge&logo=rust&logoColor=E07A5F)
+![PHP](https://img.shields.io/badge/PHP-1F1918?style=for-the-badge&logo=php&logoColor=89C2D9)
+![Kotlin](https://img.shields.io/badge/Kotlin-1F1918?style=for-the-badge&logo=kotlin&logoColor=E07A5F)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F1918?style=for-the-badge&logo=postgresql&logoColor=89C2D9)
+![MySQL](https://img.shields.io/badge/MySQL-1F1918?style=for-the-badge&logo=mysql&logoColor=F6C453)
+![MariaDB](https://img.shields.io/badge/MariaDB-1F1918?style=for-the-badge&logo=mariadb&logoColor=F5EBE0)
+
+#### 🧭 3D, Game Dev, Design & Hardware
+![Three.js](https://img.shields.io/badge/Three.js-1F1918?style=for-the-badge&logo=threedotjs&logoColor=F5EBE0)
+![Blender](https://img.shields.io/badge/Blender-1F1918?style=for-the-badge&logo=blender&logoColor=E07A5F)
+![Unity](https://img.shields.io/badge/Unity-1F1918?style=for-the-badge&logo=unity&logoColor=F5EBE0)
+![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-1F1918?style=for-the-badge&logo=unrealengine&logoColor=F5EBE0)
+![Figma](https://img.shields.io/badge/Figma-1F1918?style=for-the-badge&logo=figma&logoColor=E07A5F)
+![Arduino](https://img.shields.io/badge/Arduino-1F1918?style=for-the-badge&logo=arduino&logoColor=89C2D9)
+![Android](https://img.shields.io/badge/Android-1F1918?style=for-the-badge&logo=android&logoColor=F6C453)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-1F1918?style=for-the-badge&logo=googlecloud&logoColor=89C2D9)
+![Linux](https://img.shields.io/badge/Linux-1F1918?style=for-the-badge&logo=linux&logoColor=F6C453)
+![Git](https://img.shields.io/badge/Git-1F1918?style=for-the-badge&logo=git&logoColor=C1121F)
+
+</div>
+
+<br/>
+
+<img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />
+
+### 📊 Telemetria do Repositório (`GitHub Stats`)
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=geovanheew&background=171210&border=D4942A&stroke=2A1F1B&ring=F6C453&fire=C1121F&currStreakNum=F5EBE0&sideNums=F5EBE0&currStreakLabel=F6C453&sideLabels=E07A5F&dates=89C2D9&border_radius=10" alt="GitHub Streak" />
+
+</div>
