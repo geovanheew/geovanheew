@@ -1,0 +1,1032 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 434" width="100%" height="434">
+  <defs>
+    <!-- Céu noturno aeronáutico com horizonte quente de latão -->
+    <linearGradient id="aeroSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121922"/>
+      <stop offset="55%" stop-color="#1A222B"/>
+      <stop offset="100%" stop-color="#29241E"/>
+    </linearGradient>
+
+    <!-- Grade técnica Aeronautics Blueprint -->
+    <pattern id="aeroGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#3A5468" stroke-opacity="0.32" stroke-width="1"/>
+    </pattern>
+
+    <!-- Latão Create Brass Casing -->
+    <linearGradient id="brassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9ED83"/>
+      <stop offset="45%" stop-color="#DEC268"/>
+      <stop offset="85%" stop-color="#C5934A"/>
+      <stop offset="100%" stop-color="#855839"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo + Grade -->
+  <rect width="900" height="434" rx="10" fill="url(#aeroSky)"/>
+  <rect width="900" height="434" rx="10" fill="url(#aeroGrid)"/>
+
+  <!-- Nuvens estilizadas sutis no horizonte inferior -->
+  <g fill="#2E3D4B" opacity="0.48">
+    <ellipse cx="145" cy="420" rx="125" ry="26"/>
+    <ellipse cx="380" cy="426" rx="170" ry="24"/>
+    <ellipse cx="675" cy="418" rx="155" ry="28"/>
+  </g>
+
+  <!-- Bússolas / Hélices Aeronáuticas sutis nas laterais -->
+  <g opacity="0.35">
+    <circle cx="88" cy="217" r="52" fill="none" stroke="#C5934A" stroke-width="1.8"/>
+    <circle cx="88" cy="217" r="40" fill="none" stroke="#89C2D9" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="48" y1="217" x2="128" y2="217" stroke="#C5934A" stroke-width="1.5"/>
+    <line x1="88" y1="177" x2="88" y2="257" stroke="#C5934A" stroke-width="1.5"/>
+    <circle cx="88" cy="217" r="5" fill="#DEC268"/>
+
+    <circle cx="812" cy="217" r="52" fill="none" stroke="#C5934A" stroke-width="1.8"/>
+    <circle cx="812" cy="217" r="40" fill="none" stroke="#89C2D9" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="772" y1="217" x2="852" y2="217" stroke="#C5934A" stroke-width="1.5"/>
+    <line x1="812" y1="177" x2="812" y2="257" stroke="#C5934A" stroke-width="1.5"/>
+    <circle cx="812" cy="217" r="5" fill="#DEC268"/>
+  </g>
+
+  <!-- Marcações de Altímetro no topo e na base -->
+  <g>
+    <line x1="44" y1="14" x2="44" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="44" y1="420" x2="44" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="64" y1="14" x2="64" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="64" y1="420" x2="64" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="84" y1="14" x2="84" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="84" y1="420" x2="84" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="104" y1="14" x2="104" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="104" y1="420" x2="104" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="124" y1="14" x2="124" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="124" y1="420" x2="124" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="144" y1="14" x2="144" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="144" y1="420" x2="144" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="164" y1="14" x2="164" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="164" y1="420" x2="164" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="184" y1="14" x2="184" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="184" y1="420" x2="184" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="204" y1="14" x2="204" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="204" y1="420" x2="204" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="224" y1="14" x2="224" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="224" y1="420" x2="224" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="244" y1="14" x2="244" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="244" y1="420" x2="244" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="264" y1="14" x2="264" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="264" y1="420" x2="264" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="284" y1="14" x2="284" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="284" y1="420" x2="284" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="304" y1="14" x2="304" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="304" y1="420" x2="304" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="324" y1="14" x2="324" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="324" y1="420" x2="324" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="344" y1="14" x2="344" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="344" y1="420" x2="344" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="364" y1="14" x2="364" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="364" y1="420" x2="364" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="384" y1="14" x2="384" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="384" y1="420" x2="384" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="404" y1="14" x2="404" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="404" y1="420" x2="404" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="424" y1="14" x2="424" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="424" y1="420" x2="424" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="444" y1="14" x2="444" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="444" y1="420" x2="444" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="464" y1="14" x2="464" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="464" y1="420" x2="464" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="484" y1="14" x2="484" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="484" y1="420" x2="484" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="504" y1="14" x2="504" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="504" y1="420" x2="504" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="524" y1="14" x2="524" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="524" y1="420" x2="524" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="544" y1="14" x2="544" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="544" y1="420" x2="544" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="564" y1="14" x2="564" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="564" y1="420" x2="564" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="584" y1="14" x2="584" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="584" y1="420" x2="584" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="604" y1="14" x2="604" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="604" y1="420" x2="604" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="624" y1="14" x2="624" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="624" y1="420" x2="624" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="644" y1="14" x2="644" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="644" y1="420" x2="644" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="664" y1="14" x2="664" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="664" y1="420" x2="664" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="684" y1="14" x2="684" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="684" y1="420" x2="684" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="704" y1="14" x2="704" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="704" y1="420" x2="704" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="724" y1="14" x2="724" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="724" y1="420" x2="724" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="744" y1="14" x2="744" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="744" y1="420" x2="744" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="764" y1="14" x2="764" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="764" y1="420" x2="764" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="784" y1="14" x2="784" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="784" y1="420" x2="784" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="804" y1="14" x2="804" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="804" y1="420" x2="804" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="824" y1="14" x2="824" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="824" y1="420" x2="824" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="844" y1="14" x2="844" y2="18" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+    <line x1="844" y1="420" x2="844" y2="416" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+  </g>
+
+  <!-- Moldura Create Mod Brass Casing + Cantoneiras + Rebites -->
+  <rect x="3" y="3" width="894" height="428" fill="none" stroke="url(#brassBorder)" stroke-width="4" shape-rendering="crispEdges"/>
+  <rect x="10" y="10" width="880" height="414" fill="none" stroke="#855839" stroke-opacity="0.5" stroke-width="1" shape-rendering="crispEdges"/>
+
+  <!-- 4 Cantoneiras de Latão com Rebites -->
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="2" width="16" height="16" fill="#855839" stroke="#160E0A" stroke-width="1"/>
+    <rect x="4" y="4" width="12" height="12" fill="#DEC268"/>
+    <rect x="8" y="8" width="4" height="4" fill="#4A2E17"/>
+
+    <rect x="882" y="2" width="16" height="16" fill="#855839" stroke="#160E0A" stroke-width="1"/>
+    <rect x="884" y="4" width="12" height="12" fill="#DEC268"/>
+    <rect x="888" y="8" width="4" height="4" fill="#4A2E17"/>
+
+    <rect x="2" y="416" width="16" height="16" fill="#855839" stroke="#160E0A" stroke-width="1"/>
+    <rect x="4" y="418" width="12" height="12" fill="#DEC268"/>
+    <rect x="8" y="422" width="4" height="4" fill="#4A2E17"/>
+
+    <rect x="882" y="416" width="16" height="16" fill="#855839" stroke="#160E0A" stroke-width="1"/>
+    <rect x="884" y="418" width="12" height="12" fill="#DEC268"/>
+    <rect x="888" y="422" width="4" height="4" fill="#4A2E17"/>
+  </g>
+
+  <text x="450" y="44" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  FRONTEND, MOBILE & UI  ⚙</text>
+  <g>
+    <rect x="36" y="58" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="38" y="60" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="39" y="61" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="39" y="87" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="41" y="63" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="41" y="63" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="38" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="38" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="50" y="72" width="6" height="6" fill="#F6C453" shape-rendering="crispEdges"/>
+    <rect x="50" y="72" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="119.0" y="79.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">TYPESCRIPT</text>
+  </g>
+  <g>
+    <rect x="204" y="58" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="206" y="60" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="207" y="61" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="207" y="87" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="209" y="63" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="209" y="63" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="206" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="206" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="218" y="72" width="6" height="6" fill="#F6C453" shape-rendering="crispEdges"/>
+    <rect x="218" y="72" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="287.0" y="79.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">JAVASCRIPT</text>
+  </g>
+  <g>
+    <rect x="372" y="58" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="374" y="60" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="375" y="61" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="375" y="87" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="377" y="63" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="377" y="63" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="374" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="374" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="386" y="72" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="386" y="72" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="455.0" y="79.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">REACT</text>
+  </g>
+  <g>
+    <rect x="540" y="58" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="542" y="60" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="543" y="61" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="543" y="87" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="545" y="63" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="545" y="63" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="542" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="542" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="554" y="72" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="554" y="72" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="623.0" y="79.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">REACT NATIVE</text>
+  </g>
+  <g>
+    <rect x="708" y="58" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="710" y="60" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="711" y="61" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="711" y="87" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="713" y="63" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="713" y="63" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="710" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="60" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="61" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="63" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="710" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="82" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="83" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="85" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="722" y="72" width="6" height="6" fill="#C1121F" shape-rendering="crispEdges"/>
+    <rect x="722" y="72" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="791.0" y="79.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ANGULAR</text>
+  </g>
+  <g>
+    <rect x="36" y="102" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="38" y="104" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="39" y="105" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="39" y="131" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="41" y="107" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="41" y="107" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="38" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="38" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="50" y="116" width="6" height="6" fill="#74C69D" shape-rendering="crispEdges"/>
+    <rect x="50" y="116" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="119.0" y="123.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">VUE.JS</text>
+  </g>
+  <g>
+    <rect x="204" y="102" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="206" y="104" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="207" y="105" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="207" y="131" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="209" y="107" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="209" y="107" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="206" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="206" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="218" y="116" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="218" y="116" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="287.0" y="123.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">FLUTTER</text>
+  </g>
+  <g>
+    <rect x="372" y="102" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="374" y="104" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="375" y="105" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="375" y="131" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="377" y="107" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="377" y="107" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="374" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="374" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="386" y="116" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="386" y="116" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="455.0" y="123.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ELECTRON</text>
+  </g>
+  <g>
+    <rect x="540" y="102" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="542" y="104" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="543" y="105" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="543" y="131" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="545" y="107" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="545" y="107" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="542" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="542" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="554" y="116" width="6" height="6" fill="#E07A5F" shape-rendering="crispEdges"/>
+    <rect x="554" y="116" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="623.0" y="123.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">HTML5</text>
+  </g>
+  <g>
+    <rect x="708" y="102" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="710" y="104" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="711" y="105" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="711" y="131" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="713" y="107" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="713" y="107" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="710" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="104" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="105" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="107" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="710" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="126" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="127" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="129" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="722" y="116" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="722" y="116" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="791.0" y="123.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">CSS3</text>
+  </g>
+  <text x="450" y="172" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  BACKEND, SYSTEMS & DATABASES  ⚙</text>
+  <g>
+    <rect x="36" y="186" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="38" y="188" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="39" y="189" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="39" y="215" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="41" y="191" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="41" y="191" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="38" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="38" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="50" y="200" width="6" height="6" fill="#74C69D" shape-rendering="crispEdges"/>
+    <rect x="50" y="200" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="119.0" y="207.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">NODE.JS</text>
+  </g>
+  <g>
+    <rect x="204" y="186" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="206" y="188" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="207" y="189" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="207" y="215" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="209" y="191" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="209" y="191" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="206" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="206" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="218" y="200" width="6" height="6" fill="#C1121F" shape-rendering="crispEdges"/>
+    <rect x="218" y="200" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="287.0" y="207.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">NESTJS</text>
+  </g>
+  <g>
+    <rect x="372" y="186" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="374" y="188" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="375" y="189" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="375" y="215" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="377" y="191" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="377" y="191" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="374" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="374" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="386" y="200" width="6" height="6" fill="#F5EBE0" shape-rendering="crispEdges"/>
+    <rect x="386" y="200" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="455.0" y="207.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">EXPRESS</text>
+  </g>
+  <g>
+    <rect x="540" y="186" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="542" y="188" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="543" y="189" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="543" y="215" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="545" y="191" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="545" y="191" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="542" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="542" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="554" y="200" width="6" height="6" fill="#F6C453" shape-rendering="crispEdges"/>
+    <rect x="554" y="200" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="623.0" y="207.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">PYTHON</text>
+  </g>
+  <g>
+    <rect x="708" y="186" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="710" y="188" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="711" y="189" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="711" y="215" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="713" y="191" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="713" y="191" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="710" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="188" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="189" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="191" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="710" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="210" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="211" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="213" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="722" y="200" width="6" height="6" fill="#E07A5F" shape-rendering="crispEdges"/>
+    <rect x="722" y="200" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="791.0" y="207.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">RUST</text>
+  </g>
+  <g>
+    <rect x="36" y="230" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="38" y="232" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="39" y="233" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="39" y="259" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="41" y="235" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="41" y="235" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="38" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="38" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="50" y="244" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="50" y="244" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="119.0" y="251.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">PHP</text>
+  </g>
+  <g>
+    <rect x="204" y="230" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="206" y="232" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="207" y="233" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="207" y="259" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="209" y="235" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="209" y="235" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="206" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="206" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="218" y="244" width="6" height="6" fill="#E07A5F" shape-rendering="crispEdges"/>
+    <rect x="218" y="244" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="287.0" y="251.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">KOTLIN</text>
+  </g>
+  <g>
+    <rect x="372" y="230" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="374" y="232" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="375" y="233" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="375" y="259" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="377" y="235" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="377" y="235" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="374" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="374" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="386" y="244" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="386" y="244" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="455.0" y="251.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">POSTGRESQL</text>
+  </g>
+  <g>
+    <rect x="540" y="230" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="542" y="232" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="543" y="233" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="543" y="259" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="545" y="235" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="545" y="235" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="542" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="542" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="554" y="244" width="6" height="6" fill="#F6C453" shape-rendering="crispEdges"/>
+    <rect x="554" y="244" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="623.0" y="251.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">MYSQL</text>
+  </g>
+  <g>
+    <rect x="708" y="230" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="710" y="232" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="711" y="233" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="711" y="259" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="713" y="235" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="713" y="235" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="710" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="232" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="233" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="235" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="710" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="254" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="255" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="257" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="722" y="244" width="6" height="6" fill="#F5EBE0" shape-rendering="crispEdges"/>
+    <rect x="722" y="244" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="791.0" y="251.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">MARIADB</text>
+  </g>
+  <text x="450" y="300" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  3D, GAME DEV, DESIGN & HARDWARE  ⚙</text>
+  <g>
+    <rect x="36" y="314" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="38" y="316" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="39" y="317" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="39" y="343" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="41" y="319" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="41" y="319" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="38" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="38" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="50" y="328" width="6" height="6" fill="#F5EBE0" shape-rendering="crispEdges"/>
+    <rect x="50" y="328" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="119.0" y="335.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">THREE.JS</text>
+  </g>
+  <g>
+    <rect x="204" y="314" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="206" y="316" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="207" y="317" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="207" y="343" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="209" y="319" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="209" y="319" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="206" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="206" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="218" y="328" width="6" height="6" fill="#E07A5F" shape-rendering="crispEdges"/>
+    <rect x="218" y="328" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="287.0" y="335.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">BLENDER EEVEE</text>
+  </g>
+  <g>
+    <rect x="372" y="314" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="374" y="316" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="375" y="317" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="375" y="343" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="377" y="319" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="377" y="319" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="374" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="374" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="386" y="328" width="6" height="6" fill="#F5EBE0" shape-rendering="crispEdges"/>
+    <rect x="386" y="328" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="455.0" y="335.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">UNITY</text>
+  </g>
+  <g>
+    <rect x="540" y="314" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="542" y="316" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="543" y="317" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="543" y="343" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="545" y="319" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="545" y="319" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="542" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="542" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="554" y="328" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="554" y="328" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="623.0" y="335.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">UNREAL ENGINE</text>
+  </g>
+  <g>
+    <rect x="708" y="314" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="710" y="316" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="711" y="317" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="711" y="343" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="713" y="319" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="713" y="319" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="710" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="316" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="317" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="319" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="710" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="338" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="339" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="341" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="722" y="328" width="6" height="6" fill="#E07A5F" shape-rendering="crispEdges"/>
+    <rect x="722" y="328" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="791.0" y="335.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">FIGMA</text>
+  </g>
+  <g>
+    <rect x="36" y="358" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="38" y="360" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="39" y="361" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="39" y="387" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="41" y="363" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="41" y="363" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="38" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="38" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="39" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="41" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="182" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="183" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="185" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="50" y="372" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="50" y="372" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="119.0" y="379.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ARDUINO</text>
+  </g>
+  <g>
+    <rect x="204" y="358" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="206" y="360" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="207" y="361" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="207" y="387" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="209" y="363" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="209" y="363" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="206" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="206" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="207" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="209" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="350" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="351" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="353" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="218" y="372" width="6" height="6" fill="#74C69D" shape-rendering="crispEdges"/>
+    <rect x="218" y="372" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="287.0" y="379.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ANDROID</text>
+  </g>
+  <g>
+    <rect x="372" y="358" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="374" y="360" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="375" y="361" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="375" y="387" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="377" y="363" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="377" y="363" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="374" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="374" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="375" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="377" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="518" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="519" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="521" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="386" y="372" width="6" height="6" fill="#89C2D9" shape-rendering="crispEdges"/>
+    <rect x="386" y="372" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="455.0" y="379.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">GOOGLE CLOUD</text>
+  </g>
+  <g>
+    <rect x="540" y="358" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="542" y="360" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="543" y="361" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="543" y="387" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="545" y="363" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="545" y="363" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="542" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="542" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="543" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="545" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="686" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="687" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="689" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="554" y="372" width="6" height="6" fill="#F6C453" shape-rendering="crispEdges"/>
+    <rect x="554" y="372" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="623.0" y="379.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">LINUX</text>
+  </g>
+  <g>
+    <rect x="708" y="358" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
+    <rect x="710" y="360" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
+    <rect x="711" y="361" width="150" height="2" fill="#F9ED83" shape-rendering="crispEdges"/>
+    <rect x="711" y="387" width="150" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <rect x="713" y="363" width="146" height="24" fill="#1E1613" shape-rendering="crispEdges"/>
+    <rect x="713" y="363" width="146" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- 4 Cantoneiras + Rebites -->
+    <rect x="710" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="360" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="361" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="363" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="710" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="711" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="713" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="854" y="382" width="8" height="8" fill="#855839" shape-rendering="crispEdges"/>
+    <rect x="855" y="383" width="6" height="6" fill="#DEC268" shape-rendering="crispEdges"/>
+    <rect x="857" y="385" width="2" height="2" fill="#4A2E17" shape-rendering="crispEdges"/>
+
+    <rect x="722" y="372" width="6" height="6" fill="#C1121F" shape-rendering="crispEdges"/>
+    <rect x="722" y="372" width="2" height="2" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <text x="791.0" y="379.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">GIT</text>
+  </g>
+</svg>
