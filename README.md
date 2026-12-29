@@ -37,8 +37,6 @@
 
 <img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />
 
-### 📊 Repository Telemetry (`GitHub Stats`)
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=geovanheew&background=35,151819,252A29,181B1C&border=C09044&stroke=363C3A&ring=DEB24C&fire=B81C20&currStreakNum=F2EAE0&sideNums=F2EAE0&currStreakLabel=E4BC5C&sideLabels=D67858&dates=89BCCE&border_radius=10" alt="GitHub Streak" />
 </p>
