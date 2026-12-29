@@ -3,12 +3,14 @@
 <!-- Animated Steampunk Banner (Create Aeronautics) -->
 <img src="./assets/steampunk-banner.svg" alt="Geovanne Steampunk Banner" width="100%" />
 
-<p align="center">
-  <a href="https://fluxo.tacked.net/" target="_blank"><img src="https://img.shields.io/badge/DEV_AT-FLUXO.TACKED.NET-D4942A?style=for-the-badge&logo=vercel&logoColor=171210&labelColor=1F1918" alt="Fluxo" /></a>&nbsp;
-  <a href="https://www.youtube.com/@geovanheew" target="_blank"><img src="https://img.shields.io/badge/YouTube-@geovanheew-C1121F?style=for-the-badge&logo=youtube&logoColor=F5EBE0" alt="YouTube" /></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=geovanheew&label=WORKSHOP+VIEWS&color=D4942A&style=for-the-badge" alt="Profile Views" />&nbsp;
-  <img src="https://img.shields.io/badge/LOCATION-BRAZIL-1F1918?style=for-the-badge&labelColor=8C5814" alt="Brazil" />
-</p>
+<br/><br/>
+
+<!-- Badges de Status & Social (Paleta Latão, Cobre e Carvão) -->
+<a href="https://www.youtube.com/c/geovanheew" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-@geovanheew-C1121F?style=for-the-badge&logo=youtube&logoColor=F5EBE0" alt="YouTube" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=geovanheew&label=WORKSHOP+VIEWS&color=D4942A&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/badge/LOCATION-BRAZIL-1F1918?style=for-the-badge&labelColor=8C5814" alt="Brazil" />
 
 </div>
 
@@ -23,10 +25,13 @@
 
 <img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />
 
-<!-- Tech Stack (Option 2: Create Mod Brass Casing Pixel-Art Buttons + Brass & Aeronautics) -->
-<p align="center">
-  <img src="./assets/tech-stack-brass.svg" alt="Tech Stack — Create Mod Brass Casing" width="100%" />
-</p>
+### ⚙️ Sobre a Oficina (`Workshop Log`)
+
+```text
+> Piloto & Engenheiro Criativo — Brasil 🇧🇷
+> Construindo aplicações Full-Stack, motores 3D em Three.js, jogos e automações com IA.
+> Fã de engrenagens, estética Steampunk e engenharia mecânica (Create Aeronautics vibes).
+```
 
 <img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />
 
