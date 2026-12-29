@@ -6,7 +6,7 @@
 <br/><br/>
 
 <!-- Badges de Status & Social (Paleta Latão, Cobre e Carvão) -->
-<a href="https://www.youtube.com/c/geovanheew" target="_blank">
+<a href="https://www.youtube.com/@geovanheew" target="_blank">
   <img src="https://img.shields.io/badge/YouTube-@geovanheew-C1121F?style=for-the-badge&logo=youtube&logoColor=F5EBE0" alt="YouTube" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=geovanheew&label=WORKSHOP+VIEWS&color=D4942A&style=for-the-badge" alt="Profile Views" />
