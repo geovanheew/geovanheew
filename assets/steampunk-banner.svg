@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 235" width="100%" height="235">
   <defs>
-    <!-- Fundo escuro estilo oficina/couro combinando com a imagem do Create Aeronautics -->
+    <!-- Fundo Create Train Casing / Loconautics escuro -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#171210"/>
-      <stop offset="50%" stop-color="#221915"/>
-      <stop offset="100%" stop-color="#140F0E"/>
+      <stop offset="0%" stop-color="#151819"/>
+      <stop offset="50%" stop-color="#252A29"/>
+      <stop offset="100%" stop-color="#181B1C"/>
     </linearGradient>
 
-    <!-- Latão Create Mod (Brass Casing) -->
+    <!-- Latão Create Brass Casing envelhecido -->
     <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F9ED83"/>
-      <stop offset="45%" stop-color="#DEC268"/>
-      <stop offset="80%" stop-color="#C5934A"/>
-      <stop offset="100%" stop-color="#855839"/>
+      <stop offset="0%" stop-color="#EBCE72"/>
+      <stop offset="45%" stop-color="#D0AE56"/>
+      <stop offset="80%" stop-color="#C09044"/>
+      <stop offset="100%" stop-color="#744A2E"/>
     </linearGradient>
 
     <!-- Grade técnica sutil -->
@@ -221,14 +221,26 @@
     </g>
   </g>
 
-  <!-- Moldura estilo Brass Casing + Cantoneiras + Rebites -->
-  <rect x="6" y="6" width="888" height="223" rx="11" fill="none" stroke="url(#brassGrad)" stroke-width="2.5"/>
-  <rect x="12" y="12" width="876" height="211" rx="8" fill="none" stroke="#855839" stroke-opacity="0.45" stroke-width="1"/>
-  <!-- Rebites nos 4 cantos -->
-  <circle cx="20" cy="20" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
-  <circle cx="880" cy="20" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
-  <circle cx="20" cy="215" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
-  <circle cx="880" cy="215" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
+  <!-- Moldura estilo Create Brass Casing + 4 Cantoneiras Rebitadas -->
+  <rect x="3" y="3" width="894" height="229" fill="none" stroke="url(#brassGrad)" stroke-width="4" shape-rendering="crispEdges"/>
+  <rect x="11" y="11" width="878" height="213" fill="none" stroke="#744A2E" stroke-opacity="0.6" stroke-width="1" shape-rendering="crispEdges"/>
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="2" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="4" y="4" width="12" height="12" fill="#D0AE56"/>
+    <rect x="8" y="8" width="4" height="4" fill="#402612"/>
+
+    <rect x="882" y="2" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="884" y="4" width="12" height="12" fill="#D0AE56"/>
+    <rect x="888" y="8" width="4" height="4" fill="#402612"/>
+
+    <rect x="2" y="217" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="4" y="219" width="12" height="12" fill="#D0AE56"/>
+    <rect x="8" y="223" width="4" height="4" fill="#402612"/>
+
+    <rect x="882" y="217" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="884" y="219" width="12" height="12" fill="#D0AE56"/>
+    <rect x="888" y="223" width="4" height="4" fill="#402612"/>
+  </g>
 
   <!-- Óculos do Create Mod centralizado no topo -->
   <g transform="translate(418, 14) scale(4)">

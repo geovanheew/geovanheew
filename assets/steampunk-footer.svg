@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 105" width="100%" height="105">
   <defs>
-    <!-- Mesmo fundo couro/carvão do banner do topo -->
+    <!-- Mesmo fundo Train Casing / Loconautics do banner do topo -->
     <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#171210"/>
-      <stop offset="50%" stop-color="#221915"/>
-      <stop offset="100%" stop-color="#140F0E"/>
+      <stop offset="0%" stop-color="#151819"/>
+      <stop offset="50%" stop-color="#252A29"/>
+      <stop offset="100%" stop-color="#181B1C"/>
     </linearGradient>
 
     <linearGradient id="footerBrass" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F9ED83"/>
-      <stop offset="45%" stop-color="#DEC268"/>
-      <stop offset="80%" stop-color="#C5934A"/>
-      <stop offset="100%" stop-color="#855839"/>
+      <stop offset="0%" stop-color="#EBCE72"/>
+      <stop offset="45%" stop-color="#D0AE56"/>
+      <stop offset="80%" stop-color="#C09044"/>
+      <stop offset="100%" stop-color="#744A2E"/>
     </linearGradient>
 
     <pattern id="footerGrid" width="24" height="24" patternUnits="userSpaceOnUse">
@@ -58,13 +58,26 @@
     </g>
   </g>
 
-  <!-- Moldura dupla de latão + rebites igual ao banner do topo -->
-  <rect x="6" y="6" width="888" height="93" rx="11" fill="none" stroke="url(#footerBrass)" stroke-width="2.5"/>
-  <rect x="12" y="12" width="876" height="81" rx="8" fill="none" stroke="#855839" stroke-opacity="0.45" stroke-width="1"/>
-  <circle cx="20" cy="20" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
-  <circle cx="880" cy="20" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
-  <circle cx="20" cy="85" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
-  <circle cx="880" cy="85" r="3.5" fill="#DEC268" stroke="#4A2E17" stroke-width="1"/>
+  <!-- Moldura Create Brass Casing + 4 Cantoneiras Rebitadas -->
+  <rect x="3" y="3" width="894" height="99" fill="none" stroke="url(#footerBrass)" stroke-width="4" shape-rendering="crispEdges"/>
+  <rect x="11" y="11" width="878" height="83" fill="none" stroke="#744A2E" stroke-opacity="0.6" stroke-width="1" shape-rendering="crispEdges"/>
+  <g shape-rendering="crispEdges">
+    <rect x="2" y="2" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="4" y="4" width="12" height="12" fill="#D0AE56"/>
+    <rect x="8" y="8" width="4" height="4" fill="#402612"/>
+
+    <rect x="882" y="2" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="884" y="4" width="12" height="12" fill="#D0AE56"/>
+    <rect x="888" y="8" width="4" height="4" fill="#402612"/>
+
+    <rect x="2" y="87" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="4" y="89" width="12" height="12" fill="#D0AE56"/>
+    <rect x="8" y="93" width="4" height="4" fill="#402612"/>
+
+    <rect x="882" y="87" width="16" height="16" fill="#744A2E" stroke="#160E0A" stroke-width="1"/>
+    <rect x="884" y="89" width="12" height="12" fill="#D0AE56"/>
+    <rect x="888" y="93" width="4" height="4" fill="#402612"/>
+  </g>
 
   <!-- Texto de fechamento Steampunk -->
   <text x="450" y="45" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="14" font-weight="700" fill="#DEC268" letter-spacing="2">

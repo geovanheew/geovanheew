@@ -40,7 +40,7 @@
 ### 📊 Repository Telemetry (`GitHub Stats`)
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=geovanheew&background=171210&border=D4942A&stroke=2A1F1B&ring=F6C453&fire=C1121F&currStreakNum=F5EBE0&sideNums=F5EBE0&currStreakLabel=F6C453&sideLabels=E07A5F&dates=89C2D9&border_radius=10" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=geovanheew&background=35,151819,252A29,181B1C&border=C09044&stroke=363C3A&ring=DEB24C&fire=B81C20&currStreakNum=F2EAE0&sideNums=F2EAE0&currStreakLabel=E4BC5C&sideLabels=D67858&dates=89BCCE&border_radius=10" alt="GitHub Streak" />
 </p>
 
 <!-- Matching Steampunk Footer Banner -->

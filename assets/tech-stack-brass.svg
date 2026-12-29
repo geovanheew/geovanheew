@@ -156,7 +156,7 @@
     <rect x="888" y="422" width="4" height="4" fill="#4A2E17"/>
   </g>
 
-  <text x="450" y="44" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  FRONTEND, MOBILE & UI  ⚙</text>
+  <text x="450" y="44" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  FRONTEND, MOBILE &amp; UI  ⚙</text>
   <g>
     <rect x="36" y="58" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
     <rect x="38" y="60" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
@@ -447,7 +447,7 @@
 
     <text x="791.0" y="123.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">CSS3</text>
   </g>
-  <text x="450" y="172" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  BACKEND, SYSTEMS & DATABASES  ⚙</text>
+  <text x="450" y="172" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  BACKEND, SYSTEMS &amp; DATABASES  ⚙</text>
   <g>
     <rect x="36" y="186" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
     <rect x="38" y="188" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
@@ -738,7 +738,7 @@
 
     <text x="791.0" y="251.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">MARIADB</text>
   </g>
-  <text x="450" y="300" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  3D, GAME DEV, DESIGN & HARDWARE  ⚙</text>
+  <text x="450" y="300" text-anchor="middle" font-family="'Consolas', monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  3D, GAME DEV, DESIGN &amp; HARDWARE  ⚙</text>
   <g>
     <rect x="36" y="314" width="156" height="34" fill="#120C09" shape-rendering="crispEdges"/>
     <rect x="38" y="316" width="152" height="30" fill="#C5934A" shape-rendering="crispEdges"/>
