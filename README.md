@@ -25,7 +25,7 @@
 
 <!-- Tech Stack (Option 2: Create Mod Brass Casing Pixel-Art Buttons + Brass & Aeronautics) -->
 <p align="center">
-  <img src="./assets/tech-stack-brass.svg?v=2" alt="Tech Stack — Create Mod Brass Casing" width="100%" />
+  <img src="./assets/tech-stack.svg" alt="Tech Stack — Create Mod Brass Casing" width="100%" />
 </p>
 
 <img src="./assets/gears-divider.svg" alt="Gears Divider" width="100%" />

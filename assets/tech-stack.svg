@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 434" width="100%" height="434">
+  <defs>
+    <linearGradient id="aeroSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#121922"/>
+      <stop offset="55%" stop-color="#1A222B"/>
+      <stop offset="100%" stop-color="#29241E"/>
+    </linearGradient>
+    <pattern id="aeroGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#3A5468" stroke-opacity="0.32" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="brassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F9ED83"/>
+      <stop offset="45%" stop-color="#DEC268"/>
+      <stop offset="85%" stop-color="#C5934A"/>
+      <stop offset="100%" stop-color="#855839"/>
+    </linearGradient>
+    <!-- Single reusable Create Mod Brass Casing button template -->
+    <g id="btn" shape-rendering="crispEdges">
+      <rect x="0" y="0" width="156" height="34" fill="#120C09"/>
+      <rect x="2" y="2" width="152" height="30" fill="#C5934A"/>
+      <rect x="3" y="3" width="150" height="2" fill="#F9ED83"/>
+      <rect x="3" y="29" width="150" height="2" fill="#6E3B2C"/>
+      <rect x="5" y="5" width="146" height="24" fill="#1E1613"/>
+      <rect x="2" y="2" width="8" height="8" fill="#855839"/>
+      <rect x="3" y="3" width="6" height="6" fill="#DEC268"/>
+      <rect x="5" y="5" width="2" height="2" fill="#4A2E17"/>
+      <rect x="146" y="2" width="8" height="8" fill="#855839"/>
+      <rect x="147" y="3" width="6" height="6" fill="#DEC268"/>
+      <rect x="149" y="5" width="2" height="2" fill="#4A2E17"/>
+      <rect x="2" y="24" width="8" height="8" fill="#855839"/>
+      <rect x="3" y="25" width="6" height="6" fill="#DEC268"/>
+      <rect x="5" y="27" width="2" height="2" fill="#4A2E17"/>
+      <rect x="146" y="24" width="8" height="8" fill="#855839"/>
+      <rect x="147" y="25" width="6" height="6" fill="#DEC268"/>
+      <rect x="149" y="27" width="2" height="2" fill="#4A2E17"/>
+    </g>
+    <g id="corner" shape-rendering="crispEdges">
+      <rect x="0" y="0" width="16" height="16" fill="#855839" stroke="#160E0A" stroke-width="1"/>
+      <rect x="2" y="2" width="12" height="12" fill="#DEC268"/>
+      <rect x="6" y="6" width="4" height="4" fill="#4A2E17"/>
+    </g>
+  </defs>
+
+  <rect width="900" height="434" rx="10" fill="url(#aeroSky)"/>
+  <rect width="900" height="434" rx="10" fill="url(#aeroGrid)"/>
+  <g fill="#2E3D4B" opacity="0.48">
+    <ellipse cx="145" cy="420" rx="125" ry="26"/>
+    <ellipse cx="380" cy="426" rx="170" ry="24"/>
+    <ellipse cx="675" cy="418" rx="155" ry="28"/>
+  </g>
+  <g opacity="0.35">
+    <circle cx="88" cy="217" r="52" fill="none" stroke="#C5934A" stroke-width="1.8"/>
+    <circle cx="88" cy="217" r="40" fill="none" stroke="#89C2D9" stroke-width="1" stroke-dasharray="4 4"/>
+    <path d="M48 217H128 M88 177V257" stroke="#C5934A" stroke-width="1.5"/>
+    <circle cx="88" cy="217" r="5" fill="#DEC268"/>
+    <circle cx="812" cy="217" r="52" fill="none" stroke="#C5934A" stroke-width="1.8"/>
+    <circle cx="812" cy="217" r="40" fill="none" stroke="#89C2D9" stroke-width="1" stroke-dasharray="4 4"/>
+    <path d="M772 217H852 M812 177V257" stroke="#C5934A" stroke-width="1.5"/>
+    <circle cx="812" cy="217" r="5" fill="#DEC268"/>
+  </g>
+  <path d="M44 14v4 M44 420v-4 M64 14v4 M64 420v-4 M84 14v4 M84 420v-4 M104 14v4 M104 420v-4 M124 14v4 M124 420v-4 M144 14v4 M144 420v-4 M164 14v4 M164 420v-4 M184 14v4 M184 420v-4 M204 14v4 M204 420v-4 M224 14v4 M224 420v-4 M244 14v4 M244 420v-4 M264 14v4 M264 420v-4 M284 14v4 M284 420v-4 M304 14v4 M304 420v-4 M324 14v4 M324 420v-4 M344 14v4 M344 420v-4 M364 14v4 M364 420v-4 M384 14v4 M384 420v-4 M404 14v4 M404 420v-4 M424 14v4 M424 420v-4 M444 14v4 M444 420v-4 M464 14v4 M464 420v-4 M484 14v4 M484 420v-4 M504 14v4 M504 420v-4 M524 14v4 M524 420v-4 M544 14v4 M544 420v-4 M564 14v4 M564 420v-4 M584 14v4 M584 420v-4 M604 14v4 M604 420v-4 M624 14v4 M624 420v-4 M644 14v4 M644 420v-4 M664 14v4 M664 420v-4 M684 14v4 M684 420v-4 M704 14v4 M704 420v-4 M724 14v4 M724 420v-4 M744 14v4 M744 420v-4 M764 14v4 M764 420v-4 M784 14v4 M784 420v-4 M804 14v4 M804 420v-4 M824 14v4 M824 420v-4 M844 14v4 M844 420v-4" stroke="#DEC268" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="3" y="3" width="894" height="428" fill="none" stroke="url(#brassBorder)" stroke-width="4" shape-rendering="crispEdges"/>
+  <rect x="10" y="10" width="880" height="414" fill="none" stroke="#855839" stroke-opacity="0.5" stroke-width="1" shape-rendering="crispEdges"/>
+  <use href="#corner" x="2" y="2"/>
+  <use href="#corner" x="882" y="2"/>
+  <use href="#corner" x="2" y="416"/>
+  <use href="#corner" x="882" y="416"/>
+
+  <text x="450" y="44" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  FRONTEND, MOBILE &amp; UI  ⚙</text>
+  <use href="#btn" x="36" y="58"/><rect x="50" y="72" width="6" height="6" fill="#F6C453"/><text x="119" y="79" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">TYPESCRIPT</text>
+  <use href="#btn" x="204" y="58"/><rect x="218" y="72" width="6" height="6" fill="#F6C453"/><text x="287" y="79" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">JAVASCRIPT</text>
+  <use href="#btn" x="372" y="58"/><rect x="386" y="72" width="6" height="6" fill="#89C2D9"/><text x="455" y="79" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">REACT</text>
+  <use href="#btn" x="540" y="58"/><rect x="554" y="72" width="6" height="6" fill="#89C2D9"/><text x="623" y="79" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">REACT NATIVE</text>
+  <use href="#btn" x="708" y="58"/><rect x="722" y="72" width="6" height="6" fill="#C1121F"/><text x="791" y="79" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ANGULAR</text>
+  <use href="#btn" x="36" y="102"/><rect x="50" y="116" width="6" height="6" fill="#74C69D"/><text x="119" y="123" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">VUE.JS</text>
+  <use href="#btn" x="204" y="102"/><rect x="218" y="116" width="6" height="6" fill="#89C2D9"/><text x="287" y="123" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">FLUTTER</text>
+  <use href="#btn" x="372" y="102"/><rect x="386" y="116" width="6" height="6" fill="#89C2D9"/><text x="455" y="123" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ELECTRON</text>
+  <use href="#btn" x="540" y="102"/><rect x="554" y="116" width="6" height="6" fill="#E07A5F"/><text x="623" y="123" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">HTML5</text>
+  <use href="#btn" x="708" y="102"/><rect x="722" y="116" width="6" height="6" fill="#89C2D9"/><text x="791" y="123" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">CSS3</text>
+  <text x="450" y="172" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  BACKEND, SYSTEMS &amp; DATABASES  ⚙</text>
+  <use href="#btn" x="36" y="186"/><rect x="50" y="200" width="6" height="6" fill="#74C69D"/><text x="119" y="207" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">NODE.JS</text>
+  <use href="#btn" x="204" y="186"/><rect x="218" y="200" width="6" height="6" fill="#C1121F"/><text x="287" y="207" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">NESTJS</text>
+  <use href="#btn" x="372" y="186"/><rect x="386" y="200" width="6" height="6" fill="#F5EBE0"/><text x="455" y="207" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">EXPRESS</text>
+  <use href="#btn" x="540" y="186"/><rect x="554" y="200" width="6" height="6" fill="#F6C453"/><text x="623" y="207" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">PYTHON</text>
+  <use href="#btn" x="708" y="186"/><rect x="722" y="200" width="6" height="6" fill="#E07A5F"/><text x="791" y="207" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">RUST</text>
+  <use href="#btn" x="36" y="230"/><rect x="50" y="244" width="6" height="6" fill="#89C2D9"/><text x="119" y="251" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">PHP</text>
+  <use href="#btn" x="204" y="230"/><rect x="218" y="244" width="6" height="6" fill="#E07A5F"/><text x="287" y="251" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">KOTLIN</text>
+  <use href="#btn" x="372" y="230"/><rect x="386" y="244" width="6" height="6" fill="#89C2D9"/><text x="455" y="251" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">POSTGRESQL</text>
+  <use href="#btn" x="540" y="230"/><rect x="554" y="244" width="6" height="6" fill="#F6C453"/><text x="623" y="251" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">MYSQL</text>
+  <use href="#btn" x="708" y="230"/><rect x="722" y="244" width="6" height="6" fill="#F5EBE0"/><text x="791" y="251" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">MARIADB</text>
+  <text x="450" y="300" text-anchor="middle" font-family="Consolas,monospace" font-size="13" font-weight="700" fill="#DEC268" letter-spacing="2">⚙  3D, GAME DEV, DESIGN &amp; HARDWARE  ⚙</text>
+  <use href="#btn" x="36" y="314"/><rect x="50" y="328" width="6" height="6" fill="#F5EBE0"/><text x="119" y="335" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">THREE.JS</text>
+  <use href="#btn" x="204" y="314"/><rect x="218" y="328" width="6" height="6" fill="#E07A5F"/><text x="287" y="335" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">BLENDER EEVEE</text>
+  <use href="#btn" x="372" y="314"/><rect x="386" y="328" width="6" height="6" fill="#F5EBE0"/><text x="455" y="335" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">UNITY</text>
+  <use href="#btn" x="540" y="314"/><rect x="554" y="328" width="6" height="6" fill="#89C2D9"/><text x="623" y="335" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">UNREAL ENGINE</text>
+  <use href="#btn" x="708" y="314"/><rect x="722" y="328" width="6" height="6" fill="#E07A5F"/><text x="791" y="335" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">FIGMA</text>
+  <use href="#btn" x="36" y="358"/><rect x="50" y="372" width="6" height="6" fill="#89C2D9"/><text x="119" y="379" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ARDUINO</text>
+  <use href="#btn" x="204" y="358"/><rect x="218" y="372" width="6" height="6" fill="#74C69D"/><text x="287" y="379" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">ANDROID</text>
+  <use href="#btn" x="372" y="358"/><rect x="386" y="372" width="6" height="6" fill="#89C2D9"/><text x="455" y="379" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">GOOGLE CLOUD</text>
+  <use href="#btn" x="540" y="358"/><rect x="554" y="372" width="6" height="6" fill="#F6C453"/><text x="623" y="379" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">LINUX</text>
+  <use href="#btn" x="708" y="358"/><rect x="722" y="372" width="6" height="6" fill="#C1121F"/><text x="791" y="379" text-anchor="middle" font-family="Consolas,monospace" font-size="11.5" font-weight="700" fill="#F5EBE0" letter-spacing="0.8">GIT</text>
+</svg>
