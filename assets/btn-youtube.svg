@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 40" width="228" height="40">
+  <g>
+    <!-- Outer dark outline -->
+    <rect x="0" y="0" width="228" height="40" fill="#120C09" shape-rendering="crispEdges"/>
+    <!-- Create Mod Brass Casing frame -->
+    <rect x="2" y="2" width="224" height="36" fill="#C09044" shape-rendering="crispEdges"/>
+    <rect x="3" y="3" width="222" height="2" fill="#EBCE72" shape-rendering="crispEdges"/>
+    <rect x="3" y="35" width="222" height="2" fill="#6E3B2C" shape-rendering="crispEdges"/>
+    <!-- Dark Loconautics interior -->
+    <rect x="5" y="5" width="218" height="30" fill="#1D2122" shape-rendering="crispEdges"/>
+    <rect x="5" y="5" width="218" height="1" fill="#120C09" shape-rendering="crispEdges"/>
+
+    <!-- 4 Corner Brass Plates + Rivets -->
+    <rect x="2" y="2" width="9" height="9" fill="#744A2E" shape-rendering="crispEdges"/>
+    <rect x="3" y="3" width="7" height="7" fill="#D0AE56" shape-rendering="crispEdges"/>
+    <rect x="5" y="5" width="3" height="3" fill="#402612" shape-rendering="crispEdges"/>
+
+    <rect x="217" y="2" width="9" height="9" fill="#744A2E" shape-rendering="crispEdges"/>
+    <rect x="218" y="3" width="7" height="7" fill="#D0AE56" shape-rendering="crispEdges"/>
+    <rect x="220" y="5" width="3" height="3" fill="#402612" shape-rendering="crispEdges"/>
+
+    <rect x="2" y="29" width="9" height="9" fill="#744A2E" shape-rendering="crispEdges"/>
+    <rect x="3" y="30" width="7" height="7" fill="#D0AE56" shape-rendering="crispEdges"/>
+    <rect x="5" y="32" width="3" height="3" fill="#402612" shape-rendering="crispEdges"/>
+
+    <rect x="217" y="29" width="9" height="9" fill="#744A2E" shape-rendering="crispEdges"/>
+    <rect x="218" y="30" width="7" height="7" fill="#D0AE56" shape-rendering="crispEdges"/>
+    <rect x="220" y="32" width="3" height="3" fill="#402612" shape-rendering="crispEdges"/>
+
+    <!-- Accent indicator gem -->
+    <rect x="16" y="16" width="8" height="8" fill="#C1121F" shape-rendering="crispEdges"/>
+    <rect x="16" y="16" width="3" height="3" fill="#FFFFFF" opacity="0.65" shape-rendering="crispEdges"/>
+
+    <!-- Text -->
+    <text x="121.0" y="24.0" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#F5EBE0" letter-spacing="1">YOUTUBE • @GEOVANHEEW</text>
+  </g>
+</svg>
