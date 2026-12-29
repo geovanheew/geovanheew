@@ -21,8 +21,8 @@
 ### ⚙️ Sobre a Oficina (`Workshop Log`)
 
 ```text
-> Piloto & Engenheiro Criativo — Brasil 🇧🇷
-> Construindo aplicações Full-Stack, motores 3D em Three.js, jogos e automações com IA.
+> Entusiasta de Tecnologia Militar & Engenheiro Criativo — Brasil 🇧🇷
+> Construindo aplicações Full-Stack, motores 3D em Three.js, Blender EEVEE, Jogos e automações com IA.
 > Fã de engrenagens, estética Steampunk e engenharia mecânica (Create Aeronautics vibes).
 ```
 
